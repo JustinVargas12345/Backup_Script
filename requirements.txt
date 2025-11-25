@@ -26,3 +26,13 @@ python-json-logger
 # Testing
 pytest
 docker
+
+
+#Utilidades
+psycopg2
+pymysql
+pymongo
+python-dotenv
+PyYAML
+colorlog
+cryptography
